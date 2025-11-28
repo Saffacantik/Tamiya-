@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cute Tote Bag Shop</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Raleway:700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Glacial+Indifference&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --pink: #ffb6d5;
+      --blue: #aee7ff;
+      --soft-yellow: #fff9c4;
+      --soft-green: #c8f7c5;
+      --soft-purple: #e1cfff;
+      --white: #fff;
+      --shadow: 0 4px 24px 0 rgba(255, 182, 213, 0.3), 0 2px 4px 0 rgba(174, 231, 255, 0.2);
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, var(--pink) 0%, var(--blue) 100%);
+      min-height: 100vh;
+      font-family: 'Glacial Indifference', Arial, sans-serif;
+      color: #444;
+    }
+    header {
+      background: linear-gradient(90deg, var(--pink), var(--blue));
+      padding: 32px 0 24px 0;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+    header h1 {
+      font-family: 'Raleway', Arial, sans-serif;
+      font-size: 2.8rem;
+      color: #fff;
+      letter-spacing: 2px;
+      margin: 0;
+      text-shadow: 2px 2px 8px #ffb6d5, 1px 1px 4px #aee7ff;
+    }
+    .container {
+      max-width: 420px;
+      margin: 40px auto;
+      background: var(--white);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      padding: 32px 24px 32px 24px;
+      text-align: center;
+      position: relative;
+    }
+    .product-img {
+      width: 220px;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 18px;
+      box-shadow: 0 2px 16px 0 rgba(255, 182, 213, 0.25);
+      margin-bottom: 18px;
+      transition: box-shadow 0.3s;
+      background: linear-gradient(135deg, var(--soft-yellow), var(--soft-green), var(--soft-purple));
+      border: 6px solid var(--pink);
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .product-img.glow {
+      box-shadow: 0 0 40px 10px #ffb6d5, 0 0 80px 20px #aee7ff;
+      border-color: var(--blue);
+    }
+    .description {
+      font-size: 1.1rem;
+      margin-bottom: 18px;
+      font-family: 'Glacial Indifference', Arial, sans-serif;
+      color: #6d4c7d;
+      background: linear-gradient(90deg, var(--soft-yellow), var(--soft-purple), var(--soft-green));
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 2px 8px 0 rgba(174, 231, 255, 0.08);
+    }
+    .price {
+      font-size: 1.3rem;
+      font-weight: bold;
+      color: #ff69b4;
+      margin-bottom: 24px;
+      font-family: 'Raleway', Arial, sans-serif;
+    }
+    .light-btn {
+      background: linear-gradient(90deg, var(--pink), var(--blue));
+      color: #fff;
+      border: none;
+      border-radius: 24px;
+      padding: 14px 38px;
+      font-size: 1.1rem;
+      font-family: 'Raleway', Arial, sans-serif;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 2px 8px 0 rgba(255, 182, 213, 0.2);
+      transition: background 0.2s, box-shadow 0.2s;
+      outline: none;
+      margin-bottom: 10px;
+    }
+    .light-btn:hover {
+      background: linear-gradient(90deg, var(--blue), var(--pink));
+      box-shadow: 0 0 16px 2px #aee7ff;
+    }
+    /* Decorative dots */
+    .dot {
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.5;
+      z-index: 0;
+    }
+    .dot1 { width: 40px; height: 40px; background: var(--soft-yellow); top: -20px; left: -20px;}
+    .dot2 { width: 28px; height: 28px; background: var(--soft-purple); top: 30px; right: -14px;}
+    .dot3 { width: 22px; height: 22px; background: var(--soft-green); bottom: 20px; left: -11px;}
+    .dot4 { width: 36px; height: 36px; background: var(--blue); bottom: -18px; right: 10px;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Cute Tote Bag</h1>
+  </header>
+  <div class="container">
+    <div class="dot dot1"></div>
+    <div class="dot dot2"></div>
+    <div class="dot dot3"></div>
+    <div class="dot dot4"></div>
+    <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=80" alt="Cute Tote Bag" class="product-img" id="toteImg">
+    <div class="description">
+      <strong>Super Cute Tote Bag!</strong><br>
+      Bawa gaya ceriamu ke mana saja dengan tote bag lucu ini! Terbuat dari bahan kanvas premium, desain pink & biru yang lembut, dan ilustrasi karakter imut yang bikin hari-harimu makin berwarna. Cocok untuk sekolah, kuliah, atau hangout bareng teman!
+    </div>
+    <div class="price">Rp 35.000</div>
+    <div> Buy one free one chocolate cokkie </div>
+    <button class="light-btn" onclick="toggleLight()">Light ✨</button>
+  </div>
+  <script>
+    function toggleLight() {
+      const img = document.getElementById('toteImg');
+      img.classList.toggle('glow');
+    }
+  </script>
+</body>
+</html>
